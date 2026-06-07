@@ -144,10 +144,20 @@ export const WIDGET_CATALOG: DashboardWidget[] = [
     defaultSize: 'full',
     component: 'QuickActionsWidget',
   },
+  {
+    id: 'erp-kpi',
+    label: 'ERP KPI — Groupe Hamlet',
+    description: 'CA, encours, trésorerie et Meta Ads par société',
+    category: 'integrations',
+    modes: ['local', 'full'],
+    defaultSize: 'full',
+    component: 'ErpKpiWidget',
+  },
 ]
 
 export const LOCAL_DEFAULT_LAYOUT = [
   'briefing-bar',
+  'erp-kpi',
   'activity-timeline',
   'fleet-status',
   'task-pipeline',
